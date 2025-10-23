@@ -1,0 +1,1 @@
+# Write-a-C-program-for-calculation-of-Simple-Interest-and-Compound-Interest.
